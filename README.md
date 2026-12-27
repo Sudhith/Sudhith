@@ -292,40 +292,7 @@ I'm curious about how businesses create value, how markets react to information 
 
 <br>
 
-<!-- ==================== BEYOND CODE ====================== -->
 
-<a name="beyond"></a>
-
-<img
-  width="100%"
-  src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif"
-  alt=""
-/>
-
-<h2 align="center">Beyond Code</h2>
-
-<br>
-
-<img
-  align="right"
-  width="38%"
-  src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif"
-  alt="Typing Cat"
-/>
-
-### A little more about me.
-
-I'm a huge movie buff. I watch a lot of films and can happily spend hours discussing them.
-
-My interest in movies even led me to build a movie booking alert system because I got tired of refreshing booking pages waiting for tickets to go live.
-
-I enjoy meeting people with different perspectives, discussing ideas and collaborating on projects.
-
-If you're building something interesting, there's a good chance I'd love to be involved.
-
-<br clear="all">
-
-<br>
 
 <!-- =================== COLLABORATION ===================== -->
 
