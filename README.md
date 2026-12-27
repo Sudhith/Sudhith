@@ -123,7 +123,7 @@
 <p align="center">
   <img
     src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2600&pause=1600&color=79C7FF&center=true&vCenter=true&width=650&lines=Always+interested+in+building+things.;Always+open+to+new+ideas.;Always+happy+to+collaborate."
-    alt="Open to collaboration"
+    alt="Always Open to collaboration and please connect for exciting projects and ideas"
   />
 </p>
 
@@ -146,11 +146,6 @@
   <sub>Visakhapatnam, Andhra Pradesh, India</sub>
 </p>
 
-<p align="center">
-  <sub>17.6868° N &nbsp; · &nbsp; 83.2185° E</sub>
-</p>
-
-<br>
 
 <p align="center">
   <a href="#top">
