@@ -1,5 +1,5 @@
 <!-- ====================================================== -->
-<!--                   SAI SUDHITH                          -->
+<!--                    SAI SUDHITH                         -->
 <!-- ====================================================== -->
 
 <a name="top"></a>
@@ -11,19 +11,17 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1500&color=A78BFA&center=true&vCenter=true&width=650&lines=sudhith%40github%3A~%24+whoami;Computer+Science+Student+at+GITAM;Machine+Learning+%26+Deep+Learning;Java+%7C+Spring+Boot+%7C+System+Design;Probably+building+something+right+now."
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1500&color=A78BFA&center=true&vCenter=true&width=700&lines=sudhith%40github%3A~%24+whoami;Computer+Science+Student+at+GITAM;Java+%7C+Spring+Boot+%7C+Backend+Engineering;System+Design+%7C+Scalable+Systems;Apache+Kafka+%7C+Redis;Machine+Learning+%26+Deep+Learning;AI+Integration+%26+Applications;Finance+Enthusiast+%26+Movie+Buff;Always+building+something."
     alt="Introduction"
   />
 </p>
 
 <p align="center">
-  <a href="#about">About</a>
+  <a href="#about">About Me</a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="#interests">Interests</a>
+  <a href="#interests">What I'm Into</a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="#stack">Tech Stack</a>
-  &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="#activity">Activity</a>
   &nbsp;&nbsp; / &nbsp;&nbsp;
   <a href="#beyond">Beyond Code</a>
 </p>
@@ -32,18 +30,24 @@
 
 <p align="center">
   <img
-    src="https://komarev.com/ghpvc/?username=Sudhith&label=PROFILE+VIEWS&color=6554C0&style=flat-square"
-    alt="Profile Views"
+    src="https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00"
+    alt="Java"
   />
-  &nbsp;
   <img
-    src="https://img.shields.io/github/followers/Sudhith?label=FOLLOWERS&style=flat-square&color=6554C0&labelColor=161B22&logo=github"
-    alt="Followers"
+    src="https://img.shields.io/badge/Spring_Boot-161B22?style=for-the-badge&logo=springboot&logoColor=6DB33F"
+    alt="Spring Boot"
   />
-  &nbsp;
   <img
-    src="https://img.shields.io/badge/BASED_IN-VIZAG-6554C0?style=flat-square&labelColor=161B22"
-    alt="Location"
+    src="https://img.shields.io/badge/Apache_Kafka-161B22?style=for-the-badge&logo=apachekafka&logoColor=FFFFFF"
+    alt="Kafka"
+  />
+  <img
+    src="https://img.shields.io/badge/Redis-161B22?style=for-the-badge&logo=redis&logoColor=FF4438"
+    alt="Redis"
+  />
+  <img
+    src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=79C7FF"
+    alt="Python"
   />
 </p>
 
@@ -70,64 +74,17 @@
 
 ### Hey, I'm Sudhith.
 
-I'm a Computer Science student at **GITAM University, Visakhapatnam**.
+I'm a Computer Science student at **GITAM University, Visakhapatnam**, with a habit of turning random ideas into projects.
 
-I genuinely enjoy building things and figuring out how they work under the hood. Most of my projects start with something I'm curious about or a problem I'd like to solve for myself.
+I genuinely enjoy building things, understanding how they work under the hood and figuring out how to make them better.
 
-I'm currently working on **Machine Learning, Deep Learning and Java projects**, alongside learning **Spring Boot, DSA and System Design**.
+Currently, I'm learning **Java Backend Development, Spring Boot and System Design**, with a growing interest in distributed systems and scalable architectures.
 
-Outside of programming, I have a strong interest in **finance, investing and financial markets**.
+I also work on **Machine Learning and Deep Learning projects** and enjoy exploring how AI can be integrated into everyday applications.
+
+Outside of tech, I'm a finance enthusiast and a massive movie buff.
 
 <br clear="all">
-
-<br>
-
-<!-- ==================== ABOUT IN JAVA ==================== -->
-
-<details>
-<summary><b>Get to know me in Java</b></summary>
-
-<br>
-
-```java
-public class Sudhith {
-
-    String name = "Sai Sudhith";
-    String location = "Visakhapatnam, India";
-    String university = "GITAM University";
-
-    String[] languages = {
-        "Java",
-        "Python",
-        "C"
-    };
-
-    String[] interests = {
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Deep Learning",
-        "Backend Engineering",
-        "System Design",
-        "Finance"
-    };
-
-    String[] currentlyLearning = {
-        "Spring Boot",
-        "Data Structures & Algorithms",
-        "Low Level Design",
-        "High Level Design"
-    };
-
-    boolean enjoysBuildingThings = true;
-    boolean finishedLearning = false;
-
-    public String weekendPlans() {
-        return "Build something that was supposed to take an hour.";
-    }
-}
-```
-
-</details>
 
 <br>
 
@@ -145,6 +102,52 @@ public class Sudhith {
 
 <br>
 
+<!-- ================= BACKEND ENGINEERING ================= -->
+
+<img
+  align="left"
+  width="37%"
+  src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif"
+  alt="Backend Engineering"
+/>
+
+### Backend Engineering
+
+I'm learning to build backend applications using Java and Spring Boot, covering everything from REST APIs and database design to asynchronous communication.
+
+I'm particularly interested in understanding the engineering decisions behind large-scale applications.
+
+`Java` `Spring Boot` `REST APIs` `SQL`
+
+<br clear="all">
+
+<br>
+
+<!-- ==================== SYSTEM DESIGN ==================== -->
+
+<img
+  align="right"
+  width="38%"
+  src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif"
+  alt="System Design"
+/>
+
+### System Design & Scalability
+
+How does a booking platform handle thousands of people trying to reserve the same seat?
+
+Questions like these are what got me interested in system design.
+
+I'm exploring distributed systems, caching, message queues, concurrency and the trade-offs involved in building reliable software.
+
+`LLD` `HLD` `Kafka` `Redis` `Microservices`
+
+<br clear="all">
+
+<br>
+
+<!-- ================= ARTIFICIAL INTELLIGENCE ============= -->
+
 <img
   align="left"
   width="36%"
@@ -154,47 +157,51 @@ public class Sudhith {
 
 ### Artificial Intelligence
 
-I'm particularly interested in how machines learn, where models fail and how well they perform on unfamiliar data.
+I enjoy working with datasets, experimenting with model architectures and understanding how models behave on unfamiliar data.
 
-I enjoy working with datasets, experimenting with different architectures and exploring research ideas through code.
+I'm also interested in AI integration, connecting intelligent models with backend services and building applications around them.
 
-`Machine Learning` `Deep Learning` `Research`
+`Machine Learning` `Deep Learning` `AI Integration`
 
 <br clear="all">
 
 <br>
+
+<!-- =================== PROBLEM SOLVING =================== -->
 
 <img
   align="right"
   width="37%"
-  src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif"
-  alt="Software Engineering"
+  src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif"
+  alt="Problem Solving"
 />
 
-### Software Engineering
+### Data Structures & Algorithms
 
-I'm learning how software works behind the scenes, from designing APIs and databases to understanding how large applications handle millions of requests.
+I practice DSA in Java, focusing on understanding problem-solving patterns and developing the intuition to approach unfamiliar problems.
 
-Currently exploring backend development with Java and Spring Boot.
+I enjoy finding different ways to solve the same problem and understanding the trade-offs between them.
 
-`Java` `Spring Boot` `LLD` `HLD`
+`Java` `Algorithms` `Problem Solving`
 
 <br clear="all">
 
 <br>
 
+<!-- ====================== FINANCE ======================== -->
+
 <img
   align="left"
-  width="35%"
+  width="36%"
   src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif"
-  alt="Financial Analysis"
+  alt="Finance and Markets"
 />
 
 ### Finance & Markets
 
 Finance is one of my biggest interests outside computer science.
 
-I'm curious about how businesses create value, how markets react to information and how technology and mathematics influence financial decisions.
+I'm curious about how businesses create value, how markets react to information and how technology, mathematics and human behaviour influence financial decisions.
 
 `Finance` `Investing` `Financial Markets`
 
@@ -214,6 +221,10 @@ I'm curious about how businesses create value, how markets react to information 
 
 <h2 align="center">Languages & Tools</h2>
 
+<p align="center">
+  <sub>Technologies I work with and am currently learning.</sub>
+</p>
+
 <br>
 
 <p align="center">
@@ -230,26 +241,39 @@ I'm curious about how businesses create value, how markets react to information 
 <br>
 
 <p align="center">
-  <sub><b>MACHINE LEARNING & DATA SCIENCE</b></sub>
+  <sub><b>BACKEND DEVELOPMENT</b></sub>
 </p>
 
 <p align="center">
   <img
-    src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark"
-    alt="Machine Learning"
+    src="https://skillicons.dev/icons?i=spring,flask,mysql&theme=dark"
+    alt="Backend Development"
   />
 </p>
 
 <br>
 
 <p align="center">
-  <sub><b>BACKEND & DATABASES</b></sub>
+  <sub><b>DISTRIBUTED SYSTEMS & CACHING</b></sub>
 </p>
 
 <p align="center">
   <img
-    src="https://skillicons.dev/icons?i=java,spring,flask,mysql&theme=dark"
-    alt="Backend and Databases"
+    src="https://skillicons.dev/icons?i=kafka,redis&theme=dark"
+    alt="Kafka and Redis"
+  />
+</p>
+
+<br>
+
+<p align="center">
+  <sub><b>MACHINE LEARNING & DEEP LEARNING</b></sub>
+</p>
+
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark"
+    alt="Machine Learning"
   />
 </p>
 
@@ -268,103 +292,6 @@ I'm curious about how businesses create value, how markets react to information 
 
 <br>
 
-<!-- ================= CURRENTLY LEARNING ================== -->
-
-<img
-  width="100%"
-  src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif"
-  alt=""
-/>
-
-<br>
-
-<img
-  align="right"
-  width="38%"
-  src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif"
-  alt="Coding in peace"
-/>
-
-### Currently Learning
-
-- Data Structures & Algorithms in Java
-- Spring Boot and REST APIs
-- Object-Oriented Design
-- Low-Level and High-Level System Design
-- Machine Learning and Neural Networks
-- Database Design and Optimization
-
-<br clear="all">
-
-<br>
-
-<!-- ==================== GITHUB ACTIVITY ================== -->
-
-<a name="activity"></a>
-
-<img
-  width="100%"
-  src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif"
-  alt=""
-/>
-
-<h2 align="center">GitHub Activity</h2>
-
-<br>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=Sudhith&theme=transparent&hide_border=true&ring=A78BFA&fire=79C7FF&currStreakLabel=A78BFA&sideLabels=8B949E&dates=8B949E&currStreakNum=A78BFA&sideNums=79C7FF&stroke=6554C0"
-    width="65%"
-    alt="GitHub Streak"
-  />
-</p>
-
-<br>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Sudhith&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=79c7ff&area=true&area_color=6554c0&hide_border=true&hide_title=true&radius=12"
-    width="98%"
-    alt="Contribution Graph"
-  />
-</p>
-
-<br>
-
-<!-- ===================== LEETCODE ======================== -->
-
-<h2 align="center">Problem Solving</h2>
-
-<p align="center">
-  <sub>Data Structures & Algorithms · Java</sub>
-</p>
-
-<br>
-
-<p align="center">
-  <a href="https://leetcode.com/u/Sudhith_Devadatta/">
-    <img
-      src="https://leetcard.jacoblin.cool/Sudhith_Devadatta?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0&radius=12"
-      width="65%"
-      alt="LeetCode Statistics"
-    />
-  </a>
-</p>
-
-<br>
-
-<p align="center">
-  <a href="https://leetcode.com/u/Sudhith_Devadatta/">
-    <img
-      src="https://img.shields.io/badge/LeetCode-Sudhith__Devadatta-6554C0?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=161B22"
-      alt="LeetCode"
-    />
-  </a>
-</p>
-
-<br>
-
 <!-- ==================== BEYOND CODE ====================== -->
 
 <a name="beyond"></a>
@@ -375,74 +302,39 @@ I'm curious about how businesses create value, how markets react to information 
   alt=""
 />
 
+<h2 align="center">Beyond Code</h2>
+
 <br>
 
 <img
   align="right"
-  width="39%"
-  src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif"
-  alt="Late night coding"
+  width="38%"
+  src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif"
+  alt="Typing Cat"
 />
 
-### Things I'm Curious About
+### A little more about me.
 
-A few questions that tend to occupy my mind.
+I'm a huge movie buff. I watch a lot of films and can happily spend hours discussing them.
 
-- How does a booking platform prevent two people from reserving the same seat?
-- Can a machine understand the nuances of classical music?
-- What makes an ML model reliable outside its training environment?
-- How do financial markets price uncertainty?
-- How would I design an application for a million users?
+My interest in movies even led me to build a movie booking alert system because I got tired of refreshing booking pages waiting for tickets to go live.
+
+I enjoy meeting people with different perspectives, discussing ideas and collaborating on projects.
+
+If you're building something interesting, there's a good chance I'd love to be involved.
 
 <br clear="all">
 
 <br>
 
-<!-- =================== PERSONAL TOUCH ==================== -->
-
-<blockquote>
-  <p>
-    I once decided to build a movie booking alert system because
-    I wanted to know when tickets went on sale without constantly
-    refreshing the booking page.
-  </p>
-  <p>
-    That's usually how my projects begin.
-  </p>
-</blockquote>
-
-<br>
-
-<!-- ===================== EASTER EGG ====================== -->
-
-<details>
-<summary><b>What happens when the code doesn't work?</b></summary>
-
-<br>
+<!-- =================== COLLABORATION ===================== -->
 
 <p align="center">
   <img
-    src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif"
-    width="280"
-    alt="Debugging"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2600&pause=1600&color=79C7FF&center=true&vCenter=true&width=650&lines=Always+interested+in+building+things.;Always+open+to+new+ideas.;Always+happy+to+collaborate."
+    alt="Open to collaboration"
   />
 </p>
-
-<p align="center">
-  <code>It worked yesterday.</code>
-</p>
-
-<br>
-
-<p align="center">
-  <code>git blame</code>
-</p>
-
-<p align="center">
-  <code>Oh. It was me.</code>
-</p>
-
-</details>
 
 <br>
 
