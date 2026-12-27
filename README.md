@@ -15,17 +15,6 @@
     alt="Introduction"
   />
 </p>
-
-<p align="center">
-  <a href="#about">About Me</a>
-  &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="#interests">What I'm Into</a>
-  &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="#stack">Tech Stack</a>
-  &nbsp;&nbsp; / &nbsp;&nbsp;
-  <a href="#beyond">Beyond Code</a>
-</p>
-
 <br>
 
 <p align="center">
